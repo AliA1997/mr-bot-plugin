@@ -1,0 +1,8 @@
+{
+    "name": "mr-bot-plugin",
+    "version": "1.0.0",
+    "description": "Reviews GitHub pull requests: analyzes the diff, posts inline comments, and resolves threads once they are fixed",
+    "author": {
+        "name": "Ali Alhaddad"
+    }
+}

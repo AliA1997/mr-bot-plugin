@@ -1,0 +1,8 @@
+{
+    "mcpServers": {
+        "mr-bot": {
+            "command": "python",
+            "args": ["-m", "mr_bot.main"]
+        }
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "name": "mr-bot-marketplace",
+    "owner": { "name": "you" },
+    "plugins": [
+        {
+            "name": "mr-bot-plugin",
+            "source": ".",
+            "description": "GitHub pull request review skills"
+        }
+    ]
+}

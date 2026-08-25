@@ -1,0 +1,12 @@
+{
+    "mcpServers": {
+        "mr-bot": {
+            "command": "python",
+            "args": ["-m", "mr_bot.main"],
+            "env": {
+                "GITHUB_TOKEN": "ghp_your_token_here",
+                "MR_BOT_LOGIN": "your-github-login"
+            }
+        }
+    }
+}
